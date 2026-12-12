@@ -1,0 +1,38 @@
+﻿{
+    "name":  "Nox.Sessions.V8.Runtime",
+    "rootNamespace":  "Nox.Sessions.V8.Runtime",
+    "references":  [
+                       "Nox.CCK",
+                       "UniTask",
+                       "Nox.Sessions",
+                       "Nox.Worlds",
+                       "Nox.V8",
+                       "Nox.Scripting",
+                       "Nox.Players",
+                       "Nox.Entities",
+                       "Nox.Table",
+                       "Nox.CCK.Scripting",
+                       "Nox.V8.Runtime",
+                       "Nox.CCK.V8",
+                       "Nox.CCK.Assets"
+                   ],
+    "includePlatforms":  [
+
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "autoReferenced":  true,
+    "defineConstraints":  [
+
+                          ],
+    "versionDefines":  [
+
+                       ],
+    "noEngineReferences":  false
+}

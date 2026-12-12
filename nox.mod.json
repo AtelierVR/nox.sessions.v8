@@ -1,0 +1,51 @@
+{
+  "type": "mod",
+  "id": "nox.sessions.v8",
+  "provides": [
+    "fr.hactazia.session.v8",
+    "session.v8"
+  ],
+  "name": "Session V8 Scripting",
+  "version": "1.0.0",
+  "description": "V8 scripting backend bindings for Nox session scripting.",
+  "license": "GPL-3.0",
+  "icon": null,
+  "contact": {
+    "email": "hactazia@gmail.com",
+    "source": "https://github.com/AtelierVR/nox.sessions.v8",
+    "website": "https://nox.hactazia.fr/",
+    "issues": "https://github.com/AtelierVR/nox.sessions.v8/issues"
+  },
+  "authors": [
+    {
+      "name": "Hactazia",
+      "email": "hactazia@gmail.com",
+      "website": "https://hactazia.fr/"
+    }
+  ],
+  "relations": [
+    {
+      "id": "v8",
+      "type": "depends",
+      "version": ">=1.0.0",
+      "register": "git+https://github.com/AtelierVR/nox.v8.git"
+    },
+    {
+      "id": "sessions",
+      "type": "depends",
+      "version": ">=1.0.0",
+      "register": "git+https://github.com/AtelierVR/nox.sessions.git"
+    },
+    {
+      "id": "scripting",
+      "type": "depends",
+      "version": ">=1.0.0",
+      "register": "git+https://github.com/AtelierVR/nox.scripting.git"
+    }
+  ],
+  "entrypoints": {
+    "main": [
+      "Nox.Sessions.V8.Runtime.Main"
+    ]
+  }
+}

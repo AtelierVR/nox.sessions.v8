@@ -1,0 +1,6 @@
+{
+  "name": "nox.sessions.v8",
+  "displayName": "Nox - Session V8 Scripting",
+  "version": "1.0.0",
+  "description": "V8 scripting backend bindings for Nox session scripting."
+}
